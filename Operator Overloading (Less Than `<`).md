@@ -26,7 +26,7 @@ To write a Python program that demonstrates **operator overloading** by overload
 
 ## 💻 Program
 ```
-`
+
 class A:
     def __init__(self, a):
         self.a = a
