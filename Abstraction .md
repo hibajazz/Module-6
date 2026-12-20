@@ -70,10 +70,7 @@ print("Area of Circle:", round(c.calculate_area(), 2))
 
 ```
 ## Output
-```
-Area of Rectangle: 50
-Area of Circle: 153.94
+<img width="1029" height="711" alt="{3D135A70-1626-449E-B29B-C11EA09F1BD7}" src="https://github.com/user-attachments/assets/bf273c5b-a28d-4d5a-9b9e-42e9eeae73af" />
 
-```
 ## Result
 Thus, the abstract class Shape was created successfully, and the abstract method calculate_area() was implemented in the Rectangle and Circle subclasses.
