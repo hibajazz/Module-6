@@ -33,10 +33,8 @@ for obj in (obj_goldfish, obj_hammerhead):
 
 ```
 ## OUTPUT
-```
-fish
-shark
-```
+<img width="1052" height="430" alt="{3D402836-EA53-4F74-B67B-D6032F94E314}" src="https://github.com/user-attachments/assets/8adadd0f-815b-46e8-8ddc-a9ad1cd3a3a6" />
+
 ## RESULT
 Thus , This program demonstrates method overriding: the Shark child class overrides the type() method of the parent class Fish.
 
