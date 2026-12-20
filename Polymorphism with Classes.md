@@ -58,12 +58,8 @@ func(b)
 func(m)
 ```
 ## Output
-```
-Vegetable
-Green
-Fruit
-Yellow
-```
+<img width="926" height="664" alt="{875D1720-CF31-4925-AE5D-0DCBC35214E1}" src="https://github.com/user-attachments/assets/984bd0c6-7b7f-4b25-a2a8-ea6edbcb0ca9" />
+
 
 ## Result
 Thus, the program successfully demonstrates polymorphism using the Beans and Mango classes. The generic function func(obj) accepts both objects and calls their respective type() and color() methods.
